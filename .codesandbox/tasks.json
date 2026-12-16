@@ -1,0 +1,11 @@
+{
+  "setupTasks": [{ "name": "Install", "command": "npm install" }],
+  "tasks": {
+    "start": {
+      "name": "next build && next start",
+      "command": "npm start",
+      "runAtStart": true,
+      "preview": { "port": 3000 }
+    }
+  }
+}

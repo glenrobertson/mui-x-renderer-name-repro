@@ -10,7 +10,7 @@
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
     "@mui/material": "^9.6.0",
-    "@mui/x-date-pickers": "^9.19.0",
+    "@mui/x-date-pickers": "https://pkg.pr.new/mui/mui-x/@mui/x-date-pickers@6b6adf6",
     "dayjs": "^1.11.13",
     "next": "^16.0.0",
     "react": "^19.2.0",
